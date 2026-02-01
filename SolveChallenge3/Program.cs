@@ -19,7 +19,7 @@
 
 
 
-            //int[] arr = new int[3];
+            int[] arr = new int[3];
             Console.WriteLine("enter the numbers of array");
             arr[0] = Convert.ToInt32(Console.ReadLine()); 
             arr[1] = Convert.ToInt32(Console.ReadLine()); 
@@ -37,8 +37,7 @@
             Console.WriteLine(arr[2]);
 
 
-            string name = "anas"; 
-            Console.WriteLine($"hello {name}");
+           
 
         }
     }

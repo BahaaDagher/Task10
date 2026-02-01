@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Array/Array.csproj" Id="1bdd1614-c4a0-46d0-a997-cc668d41fe3b" />
+  <Project Path="FirstApp/FirstApp.csproj" />
+  <Project Path="Input/Input.csproj" Id="fc4759cb-08c6-4e38-af28-319a4c499563" />
+  <Project Path="SolveChaleenge2/SolveChaleenge2.csproj" Id="02dd7826-bb8f-4983-8d12-0df566c0de23" />
+  <Project Path="SolveChallenge1/SolveChallenge1.csproj" Id="f267ee1f-c15e-4bdd-8f42-20e3ba01f5d8" />
+  <Project Path="SolveChallenge3/SolveChallenge3.csproj" Id="756061b7-395b-45ff-8857-652da900cf09" />
+</Solution>
